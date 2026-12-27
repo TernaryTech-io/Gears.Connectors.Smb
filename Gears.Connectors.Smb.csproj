@@ -8,6 +8,8 @@
   <PropertyGroup>
     <RootNamespace>Gears.Connectors.Smb</RootNamespace>
     <Description>The Gears SMB connector: Windows shares, NAS boxes and Samba as connected storage, signed in with a Vault credential.</Description>
+    <!-- The tests are a project of their own, below this one. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
