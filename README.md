@@ -24,7 +24,10 @@ Add one to the project's Vault:
 
 ```bash
 dotnet build
+dotnet test --project tests/Gears.Connectors.Smb.Tests
 ```
+
+Some tests start a server in Docker, and are skipped without it.
 
 It's built on [Gears.Core](https://github.com/TernaryTech-io/Gears.Core), at the version `GearsCoreVersion` sets in
 `Directory.Packages.props`. It uses [SMBLibrary](https://github.com/TalAloni/SMBLibrary).
